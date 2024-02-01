@@ -63,4 +63,4 @@ As for the moment we discovered two practical solutions to this problem:
 - Another approach is to write your own _pytest_ plugin. This option provides tons of flexibility, allowing you to
   tailor
   the testing environment to your specific needs. However, be prepared to dig deep into the pytest documentation to make
-  this work. The good news? We've already implemented this solution in our [Simweb Project](#simweb-perks)!
+  this work. The good news? We've already implemented this solution in our [Simweb Project](https://github.com/swag-engineering/simbind-cli/wiki/Simweb-Perks)!
