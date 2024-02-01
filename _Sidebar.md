@@ -5,8 +5,8 @@
 * [Python Package Structure][package-structure]
 * [Simweb Perks][simweb-perks]
 
-[motivation]: 
-[limitations]: 
-[prepare-model]: 
-[package-structure]: 
-[simweb-perks]: 
+[motivation]: https://github.com/swag-engineering/simbind-cli/Motivation
+[limitations]: https://github.com/swag-engineering/simbind-cli/Motivation
+[prepare-model]: https://github.com/swag-engineering/simbind-cli/Motivation
+[package-structure]: https://github.com/swag-engineering/simbind-cli/Motivation
+[simweb-perks]: https://github.com/swag-engineering/simbind-cli/Motivation
