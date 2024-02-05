@@ -1,6 +1,11 @@
-To run Simbind in Docker container you can use the standard [Matlab dockerfile](https://github.com/mathworks-ref-arch/matlab-dockerfile), the only challenge is with license. There are mainly two ways to handle it:
-- The easiest solution is to use a license server if your organization owns one, as described [here](https://github.com/mathworks-ref-arch/matlab-dockerfile/blob/main/Dockerfile#L71).
-- Place the license under _/usr/local/MATLAB/R2023a/licenses/_ during Docker build or use custom entry point to place this file during container launch. It is shortly described [here](https://github.com/mathworks-ref-arch/matlab-dockerfile/blob/main/Dockerfile#L78).
+To run Simbind in a Docker container, use the standard [Matlab dockerfile](https://github.com/mathworks-ref-arch/matlab-dockerfile/blob/main/Dockerfile). Note, that setup will work only with the latest _mathworks/matlab-deps:r2023b_ image, since it is based on Ubuntu 22.04 with Python 3.10, suitable for Simbind, _mathworks/matlab-deps:r2023a_ uses Ubuntu 20.04 with Python 3.8, which is incompatible with Simbind.
 
-
-Note that both cases require you to use _network license_! Using _standard license_ file is possible, but it makes setup much more difficult since you will need to manipulate username and MAC address inside the container.
+Additional steps to set up the Docker container:
+- install _python3_, _python3-pip_ _build-essential_ _cmake_ _swig_ packages with [apt](https://github.com/mathworks-ref-arch/matlab-dockerfile/blob/main/Dockerfile#L37)
+- include _MATLAB_ _Simulink_ _MATLAB_Coder_ _Simulink_Coder_ into [MATLAB_PRODUCT_LIST](https://github.com/mathworks-ref-arch/matlab-dockerfile/blob/main/Dockerfile#L18C5-L18C24)
+- install Simbind:
+  ```dockerfile
+  RUN python -m pip install --upgrade pip
+  RUN python -m pip install simbind
+  ```
+Ensure Simbind is installed after Matlab to prevent installation issues with [matlabengine](https://pypi.org/project/matlabengine/).
