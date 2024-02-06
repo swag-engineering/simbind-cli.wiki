@@ -13,4 +13,4 @@
 [package-structure]: https://github.com/swag-engineering/simbind-cli/wiki/Python-Package-Structure
 [pytest-notes]: https://github.com/swag-engineering/simbind-cli/wiki/Pytest-Notes
 [docker-notes]: https://github.com/swag-engineering/simbind-cli/wiki/Docker-Notes
-[simweb-perks]: https://github.com/swag-engineering/simbind-cli/Simweb-Perks
+[simweb-perks]: https://github.com/swag-engineering/simbind-cli/wiki/Simweb-Perks
